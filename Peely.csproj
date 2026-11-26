@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Authors>RyuuMeow</Authors>
+    <Product>Peely</Product>
+    <Description>Peel-to-archive sticky notes for the Windows desktop.</Description>
+    <RepositoryUrl>https://github.com/RyuuMeow/Peely</RepositoryUrl>
+    <DefaultItemExcludes>$(DefaultItemExcludes);dist/**</DefaultItemExcludes>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationIcon>Peely.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Tomlyn" Version="0.19.0" />
+    <EmbeddedResource Include="Peely.ico" />
+    <None Update="LICENSE;licenses/Tomlyn.txt" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="Assets/LightIBeam.cur" />
+    <EmbeddedResource Include="Assets/Phosphor/*.png" />
+    <None Update="Assets/Phosphor/LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Remove="Tests/**/*.cs" />
+  </ItemGroup>
+</Project>
